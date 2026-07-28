@@ -6,7 +6,7 @@ Este plugin permite integrar la pasarela de pagos **Zonapagos** en sitios desarr
 
 ## 🚀 Características
 
-- Compatible con WordPress 6.7.2 y WooCommerce.
+- Compatible con WordPress 6.9 y WooCommerce 10.4.3
 - Redirección automática del usuario a la pasarela de Zonapagos.
 - Gestión de transacciones exitosas, pendientes o fallidas.
 - Personalización de los parámetros de pago.
@@ -40,15 +40,6 @@ Este plugin permite integrar la pasarela de pagos **Zonapagos** en sitios desarr
 - URL de respuesta
 - URL de confirmación
 - Modo sandbox o producción
-
----
-
-## 🧪 Requisitos
-
-- WordPress 5.8 o superior (recomendado: 6.7.2+)
-- WooCommerce (opcional, pero recomendado si vendes productos)
-- PHP 7.3 o superior
-- Cuenta activa en [Zonapagos](https://www.zonapagos.com)
 
 ---
 
